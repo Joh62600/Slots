@@ -1,0 +1,361 @@
+{
+    "reveal": {
+        "type": "reveal",
+        "gameType": "basegame",
+        "items": [
+            [
+                "J2",
+                0,
+                0
+            ],
+            [
+                "X0",
+                1,
+                0
+            ],
+            [
+                "B",
+                2,
+                0
+            ],
+            [
+                "J3",
+                4,
+                0
+            ],
+            [
+                "J5",
+                5,
+                0
+            ],
+            [
+                "J4",
+                7,
+                0
+            ],
+            [
+                "C",
+                0,
+                1
+            ],
+            [
+                "P",
+                1,
+                1
+            ],
+            [
+                "J1",
+                2,
+                1
+            ],
+            [
+                "J1",
+                3,
+                1
+            ],
+            [
+                "V",
+                4,
+                1
+            ],
+            [
+                "J4",
+                6,
+                1
+            ],
+            [
+                "R",
+                7,
+                1
+            ],
+            [
+                "J1",
+                0,
+                2
+            ],
+            [
+                "J4",
+                2,
+                2
+            ],
+            [
+                "R",
+                3,
+                2
+            ],
+            [
+                "J2",
+                4,
+                2
+            ],
+            [
+                "X2",
+                5,
+                2
+            ],
+            [
+                "X0",
+                6,
+                2
+            ],
+            [
+                "J1",
+                7,
+                2
+            ],
+            [
+                "J1",
+                0,
+                3
+            ],
+            [
+                "J6",
+                1,
+                3
+            ],
+            [
+                "X2",
+                2,
+                3
+            ],
+            [
+                "J4",
+                3,
+                3
+            ],
+            [
+                "J2",
+                4,
+                3
+            ],
+            [
+                "J4",
+                5,
+                3
+            ],
+            [
+                "J1",
+                6,
+                3
+            ],
+            [
+                "J2",
+                7,
+                3
+            ],
+            [
+                "J3",
+                0,
+                4
+            ],
+            [
+                "J4",
+                2,
+                4
+            ],
+            [
+                "J2",
+                3,
+                4
+            ],
+            [
+                "J2",
+                4,
+                4
+            ],
+            [
+                "J2",
+                5,
+                4
+            ],
+            [
+                "J4",
+                6,
+                4
+            ],
+            [
+                "J2",
+                7,
+                4
+            ]
+        ]
+    },
+    "setTotalWin": {
+        "type": "setTotalWin",
+        "amount": 0
+    },
+    "finalWin": {
+        "type": "finalWin",
+        "amount": 0
+    },
+    "winInfo": {
+        "type": "winInfo",
+        "totalWin": 10,
+        "multiplier": 1,
+        "wins": [
+            {
+                "symbol": "tech",
+                "kind": 3,
+                "ways": 4,
+                "wild": 1,
+                "win": 10,
+                "positions": [
+                    [
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        2
+                    ],
+                    [
+                        1,
+                        0
+                    ],
+                    [
+                        1,
+                        2
+                    ],
+                    [
+                        2,
+                        2
+                    ]
+                ]
+            }
+        ]
+    },
+    "setWin": {
+        "type": "setWin",
+        "amount": 10,
+        "winLevel": 2
+    },
+    "freeSpinTrigger": {
+        "type": "freeSpinTrigger",
+        "totalFs": 15,
+        "location": "bank",
+        "positions": [
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                1
+            ],
+            [
+                4,
+                1
+            ],
+            [
+                2,
+                0
+            ],
+            [
+                5,
+                0
+            ],
+            [
+                6,
+                4
+            ],
+            [
+                7,
+                1
+            ]
+        ]
+    },
+    "updateFreeSpin": {
+        "type": "updateFreeSpin",
+        "amount": 1,
+        "total": 15
+    },
+    "hack": {
+        "type": "hack",
+        "hacks": 0,
+        "safes": [],
+        "opened": []
+    },
+    "stickyItems": {
+        "type": "stickyItems",
+        "positions": []
+    },
+    "updateGlobalMult": {
+        "type": "updateGlobalMult",
+        "globalMult": 2
+    },
+    "freeSpinRetrigger": {
+        "type": "freeSpinRetrigger",
+        "totalFs": 19,
+        "positions": [
+            [
+                5,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                7,
+                2
+            ],
+            [
+                2,
+                3
+            ],
+            [
+                3,
+                4
+            ]
+        ]
+    },
+    "wincap": {
+        "type": "wincap",
+        "amount": 5000000
+    },
+    "freeSpinEnd": {
+        "type": "freeSpinEnd",
+        "amount": 5000000,
+        "winLevel": 10
+    },
+    "bookSymbol": {
+        "type": "bookSymbol",
+        "item": "U9"
+    },
+    "expand": {
+        "type": "expand",
+        "item": "U9",
+        "cols": [
+            0,
+            2,
+            4,
+            6
+        ]
+    },
+    "vsDuel": {
+        "type": "vsDuel",
+        "duels": [
+            [
+                10,
+                25,
+                0,
+                2
+            ]
+        ]
+    },
+    "mysteryReveal": {
+        "type": "mysteryReveal",
+        "item": "B6",
+        "cells": [
+            [
+                0,
+                2
+            ],
+            [
+                1,
+                2
+            ]
+        ],
+        "bounty": 3
+    }
+}

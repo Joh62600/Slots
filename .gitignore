@@ -1,0 +1,4 @@
+# Books Stake Engine compressés : plusieurs centaines de Mo, trop lourds pour GitHub.
+# À régénérer avec math/run.py (voir rob-cash/README.md).
+*.jsonl.zst
+__pycache__/

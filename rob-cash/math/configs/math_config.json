@@ -1,0 +1,476 @@
+{
+    "game_id": "rob_cash",
+    "bet_modes": [
+        {
+            "bet_mode": "base",
+            "cost": 1.0,
+            "rtp": 0.964,
+            "max_win": 50000
+        },
+        {
+            "bet_mode": "bonus",
+            "cost": 100.0,
+            "rtp": 0.964,
+            "max_win": 50000
+        },
+        {
+            "bet_mode": "hotel",
+            "cost": 80.0,
+            "rtp": 0.964,
+            "max_win": 50000
+        },
+        {
+            "bet_mode": "police",
+            "cost": 100.0,
+            "rtp": 0.964,
+            "max_win": 50000
+        },
+        {
+            "bet_mode": "casino",
+            "cost": 120.0,
+            "rtp": 0.964,
+            "max_win": 50000
+        },
+        {
+            "bet_mode": "museum",
+            "cost": 150.0,
+            "rtp": 0.964,
+            "max_win": 50000
+        }
+    ],
+    "fences": [
+        {
+            "bet_mode": "base",
+            "fences": [
+                {
+                    "name": "wincap",
+                    "avg_win": "50000",
+                    "rtp": "0.005",
+                    "identity_condition": {
+                        "search": [],
+                        "win_range_start": 50000,
+                        "win_range_end": 50000,
+                        "opposite": false
+                    }
+                },
+                {
+                    "name": "0",
+                    "avg_win": "0",
+                    "rtp": "0",
+                    "identity_condition": {
+                        "search": [],
+                        "win_range_start": 0,
+                        "win_range_end": 0,
+                        "opposite": false
+                    }
+                },
+                {
+                    "name": "freegame",
+                    "hr": "300",
+                    "rtp": "0.33",
+                    "identity_condition": {
+                        "search": [
+                            {
+                                "name": "symbol",
+                                "value": "scatter"
+                            }
+                        ],
+                        "win_range_start": -1,
+                        "win_range_end": -1,
+                        "opposite": false
+                    }
+                },
+                {
+                    "name": "basegame",
+                    "hr": "3.0",
+                    "rtp": "0.629",
+                    "identity_condition": {
+                        "search": [],
+                        "win_range_start": -1,
+                        "win_range_end": -1,
+                        "opposite": false
+                    }
+                }
+            ]
+        },
+        {
+            "bet_mode": "bonus",
+            "fences": [
+                {
+                    "name": "wincap",
+                    "avg_win": "50000",
+                    "rtp": "0.005",
+                    "identity_condition": {
+                        "search": [],
+                        "win_range_start": 50000,
+                        "win_range_end": 50000,
+                        "opposite": false
+                    }
+                },
+                {
+                    "name": "hotel",
+                    "hr": "4.2105",
+                    "rtp": "0.16625",
+                    "identity_condition": {
+                        "search": [
+                            {
+                                "name": "location",
+                                "value": "hotel"
+                            }
+                        ],
+                        "win_range_start": -1,
+                        "win_range_end": -1,
+                        "opposite": false
+                    }
+                },
+                {
+                    "name": "police",
+                    "hr": "4.2105",
+                    "rtp": "0.20188",
+                    "identity_condition": {
+                        "search": [
+                            {
+                                "name": "location",
+                                "value": "police"
+                            }
+                        ],
+                        "win_range_start": -1,
+                        "win_range_end": -1,
+                        "opposite": false
+                    }
+                },
+                {
+                    "name": "museum",
+                    "hr": "4.2105",
+                    "rtp": "0.2375",
+                    "identity_condition": {
+                        "search": [
+                            {
+                                "name": "location",
+                                "value": "museum"
+                            }
+                        ],
+                        "win_range_start": -1,
+                        "win_range_end": -1,
+                        "opposite": false
+                    }
+                },
+                {
+                    "name": "casino",
+                    "hr": "4.2105",
+                    "rtp": "0.26125",
+                    "identity_condition": {
+                        "search": [
+                            {
+                                "name": "location",
+                                "value": "casino"
+                            }
+                        ],
+                        "win_range_start": -1,
+                        "win_range_end": -1,
+                        "opposite": false
+                    }
+                },
+                {
+                    "name": "bank",
+                    "hr": "x",
+                    "rtp": "0.09212",
+                    "identity_condition": {
+                        "search": [
+                            {
+                                "name": "location",
+                                "value": "bank"
+                            }
+                        ],
+                        "win_range_start": -1,
+                        "win_range_end": -1,
+                        "opposite": false
+                    }
+                }
+            ]
+        },
+        {
+            "bet_mode": "hotel",
+            "fences": [
+                {
+                    "name": "wincap",
+                    "avg_win": "50000",
+                    "rtp": "0.005",
+                    "identity_condition": {
+                        "search": [],
+                        "win_range_start": 50000,
+                        "win_range_end": 50000,
+                        "opposite": false
+                    }
+                },
+                {
+                    "name": "freegame",
+                    "hr": "x",
+                    "rtp": "0.959",
+                    "identity_condition": {
+                        "search": [],
+                        "win_range_start": -1,
+                        "win_range_end": -1,
+                        "opposite": false
+                    }
+                }
+            ]
+        },
+        {
+            "bet_mode": "police",
+            "fences": [
+                {
+                    "name": "wincap",
+                    "avg_win": "50000",
+                    "rtp": "0.005",
+                    "identity_condition": {
+                        "search": [],
+                        "win_range_start": 50000,
+                        "win_range_end": 50000,
+                        "opposite": false
+                    }
+                },
+                {
+                    "name": "freegame",
+                    "hr": "x",
+                    "rtp": "0.959",
+                    "identity_condition": {
+                        "search": [],
+                        "win_range_start": -1,
+                        "win_range_end": -1,
+                        "opposite": false
+                    }
+                }
+            ]
+        },
+        {
+            "bet_mode": "casino",
+            "fences": [
+                {
+                    "name": "wincap",
+                    "avg_win": "50000",
+                    "rtp": "0.005",
+                    "identity_condition": {
+                        "search": [],
+                        "win_range_start": 50000,
+                        "win_range_end": 50000,
+                        "opposite": false
+                    }
+                },
+                {
+                    "name": "freegame",
+                    "hr": "x",
+                    "rtp": "0.959",
+                    "identity_condition": {
+                        "search": [],
+                        "win_range_start": -1,
+                        "win_range_end": -1,
+                        "opposite": false
+                    }
+                }
+            ]
+        },
+        {
+            "bet_mode": "museum",
+            "fences": [
+                {
+                    "name": "wincap",
+                    "avg_win": "50000",
+                    "rtp": "0.005",
+                    "identity_condition": {
+                        "search": [],
+                        "win_range_start": 50000,
+                        "win_range_end": 50000,
+                        "opposite": false
+                    }
+                },
+                {
+                    "name": "freegame",
+                    "hr": "x",
+                    "rtp": "0.959",
+                    "identity_condition": {
+                        "search": [],
+                        "win_range_start": -1,
+                        "win_range_end": -1,
+                        "opposite": false
+                    }
+                }
+            ]
+        }
+    ],
+    "dresses": [
+        {
+            "bet_mode": "base",
+            "dresses": [
+                {
+                    "fence": "basegame",
+                    "scale_factor": "1.2",
+                    "identity_condition_win_range": [
+                        1,
+                        2
+                    ],
+                    "prob": 1.0
+                },
+                {
+                    "fence": "freegame",
+                    "scale_factor": "0.8",
+                    "identity_condition_win_range": [
+                        1000,
+                        2000
+                    ],
+                    "prob": 1.0
+                }
+            ]
+        },
+        {
+            "bet_mode": "bonus",
+            "dresses": [
+                {
+                    "fence": "bank",
+                    "scale_factor": "0.8",
+                    "identity_condition_win_range": [
+                        1000,
+                        2000
+                    ],
+                    "prob": 1.0
+                }
+            ]
+        },
+        {
+            "bet_mode": "hotel",
+            "dresses": [
+                {
+                    "fence": "freegame",
+                    "scale_factor": "0.8",
+                    "identity_condition_win_range": [
+                        800,
+                        1600
+                    ],
+                    "prob": 1.0
+                }
+            ]
+        },
+        {
+            "bet_mode": "police",
+            "dresses": [
+                {
+                    "fence": "freegame",
+                    "scale_factor": "0.8",
+                    "identity_condition_win_range": [
+                        1000,
+                        2000
+                    ],
+                    "prob": 1.0
+                }
+            ]
+        },
+        {
+            "bet_mode": "casino",
+            "dresses": [
+                {
+                    "fence": "freegame",
+                    "scale_factor": "0.8",
+                    "identity_condition_win_range": [
+                        1200,
+                        2400
+                    ],
+                    "prob": 1.0
+                }
+            ]
+        },
+        {
+            "bet_mode": "museum",
+            "dresses": [
+                {
+                    "fence": "freegame",
+                    "scale_factor": "0.8",
+                    "identity_condition_win_range": [
+                        1500,
+                        3000
+                    ],
+                    "prob": 1.0
+                }
+            ]
+        }
+    ],
+    "bias": [
+        {
+            "bet_mode": "base",
+            "bias": [
+                {
+                    "criteria": "basegame",
+                    "range": [
+                        2.0,
+                        5.0
+                    ],
+                    "prob": 0.5
+                }
+            ]
+        },
+        {
+            "bet_mode": "bonus",
+            "bias": [
+                {
+                    "criteria": "museum",
+                    "range": [
+                        60.0,
+                        150.0
+                    ],
+                    "prob": 0.2
+                }
+            ]
+        },
+        {
+            "bet_mode": "hotel",
+            "bias": [
+                {
+                    "criteria": "freegame",
+                    "range": [
+                        48.0,
+                        120.0
+                    ],
+                    "prob": 0.2
+                }
+            ]
+        },
+        {
+            "bet_mode": "police",
+            "bias": [
+                {
+                    "criteria": "freegame",
+                    "range": [
+                        60.0,
+                        150.0
+                    ],
+                    "prob": 0.2
+                }
+            ]
+        },
+        {
+            "bet_mode": "casino",
+            "bias": [
+                {
+                    "criteria": "freegame",
+                    "range": [
+                        72.0,
+                        180.0
+                    ],
+                    "prob": 0.2
+                }
+            ]
+        },
+        {
+            "bet_mode": "museum",
+            "bias": [
+                {
+                    "criteria": "freegame",
+                    "range": [
+                        90.0,
+                        225.0
+                    ],
+                    "prob": 0.2
+                }
+            ]
+        }
+    ]
+}

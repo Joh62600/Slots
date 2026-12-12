@@ -1,0 +1,354 @@
+{
+    "reveal": {
+        "type": "reveal",
+        "gameType": "basegame",
+        "items": [
+            [
+                "J5",
+                0,
+                0
+            ],
+            [
+                "C",
+                2,
+                0
+            ],
+            [
+                "J6",
+                3,
+                0
+            ],
+            [
+                "V",
+                4,
+                0
+            ],
+            [
+                "J2",
+                6,
+                0
+            ],
+            [
+                "C",
+                7,
+                0
+            ],
+            [
+                "J5",
+                0,
+                1
+            ],
+            [
+                "J3",
+                2,
+                1
+            ],
+            [
+                "J2",
+                4,
+                1
+            ],
+            [
+                "J1",
+                5,
+                1
+            ],
+            [
+                "C",
+                6,
+                1
+            ],
+            [
+                "J2",
+                7,
+                1
+            ],
+            [
+                "J2",
+                0,
+                2
+            ],
+            [
+                "J2",
+                1,
+                2
+            ],
+            [
+                "C",
+                2,
+                2
+            ],
+            [
+                "J2",
+                3,
+                2
+            ],
+            [
+                "J3",
+                4,
+                2
+            ],
+            [
+                "J2",
+                5,
+                2
+            ],
+            [
+                "J1",
+                6,
+                2
+            ],
+            [
+                "R",
+                7,
+                2
+            ],
+            [
+                "J1",
+                0,
+                3
+            ],
+            [
+                "J1",
+                1,
+                3
+            ],
+            [
+                "J2",
+                2,
+                3
+            ],
+            [
+                "X3",
+                3,
+                3
+            ],
+            [
+                "J4",
+                4,
+                3
+            ],
+            [
+                "C",
+                5,
+                3
+            ],
+            [
+                "J2",
+                6,
+                3
+            ],
+            [
+                "X0",
+                7,
+                3
+            ],
+            [
+                "J2",
+                0,
+                4
+            ],
+            [
+                "J3",
+                1,
+                4
+            ],
+            [
+                "X2",
+                2,
+                4
+            ],
+            [
+                "J3",
+                3,
+                4
+            ],
+            [
+                "V",
+                4,
+                4
+            ],
+            [
+                "J5",
+                6,
+                4
+            ]
+        ]
+    },
+    "setTotalWin": {
+        "type": "setTotalWin",
+        "amount": 0
+    },
+    "finalWin": {
+        "type": "finalWin",
+        "amount": 0
+    },
+    "winInfo": {
+        "type": "winInfo",
+        "totalWin": 120,
+        "multiplier": 1,
+        "wins": [
+            {
+                "symbol": "jewel",
+                "kind": 5,
+                "ways": 6,
+                "wild": 1,
+                "win": 120,
+                "positions": [
+                    [
+                        0,
+                        2
+                    ],
+                    [
+                        0,
+                        4
+                    ],
+                    [
+                        1,
+                        4
+                    ],
+                    [
+                        2,
+                        0
+                    ],
+                    [
+                        2,
+                        1
+                    ],
+                    [
+                        2,
+                        4
+                    ],
+                    [
+                        3,
+                        2
+                    ],
+                    [
+                        4,
+                        2
+                    ]
+                ]
+            }
+        ]
+    },
+    "setWin": {
+        "type": "setWin",
+        "amount": 120,
+        "winLevel": 3
+    },
+    "freeSpinTrigger": {
+        "type": "freeSpinTrigger",
+        "totalFs": 8,
+        "location": "hotel",
+        "positions": [
+            [
+                0,
+                2
+            ],
+            [
+                3,
+                0
+            ],
+            [
+                3,
+                4
+            ]
+        ]
+    },
+    "updateFreeSpin": {
+        "type": "updateFreeSpin",
+        "amount": 1,
+        "total": 8
+    },
+    "stickyItems": {
+        "type": "stickyItems",
+        "positions": []
+    },
+    "freeSpinEnd": {
+        "type": "freeSpinEnd",
+        "amount": 25840,
+        "winLevel": 7
+    },
+    "bookSymbol": {
+        "type": "bookSymbol",
+        "item": "U8"
+    },
+    "updateGlobalMult": {
+        "type": "updateGlobalMult",
+        "globalMult": 2
+    },
+    "mysteryReveal": {
+        "type": "mysteryReveal",
+        "item": "C",
+        "cells": [
+            [
+                3,
+                0
+            ],
+            [
+                7,
+                3
+            ]
+        ],
+        "bounty": 3
+    },
+    "vsDuel": {
+        "type": "vsDuel",
+        "duels": [
+            [
+                3,
+                50,
+                1,
+                2
+            ]
+        ]
+    },
+    "hack": {
+        "type": "hack",
+        "hacks": 0,
+        "safes": [
+            [
+                0,
+                2,
+                3
+            ],
+            [
+                2,
+                3,
+                3
+            ]
+        ],
+        "opened": []
+    },
+    "wincap": {
+        "type": "wincap",
+        "amount": 5000000
+    },
+    "freeSpinRetrigger": {
+        "type": "freeSpinRetrigger",
+        "totalFs": 12,
+        "positions": [
+            [
+                6,
+                2
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                4
+            ]
+        ]
+    },
+    "expand": {
+        "type": "expand",
+        "item": "D",
+        "cols": [
+            2,
+            3,
+            6
+        ]
+    }
+}

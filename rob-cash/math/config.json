@@ -1,0 +1,193 @@
+{
+    "workingName": "Rob Cash",
+    "frontendConfig": {
+        "file": "fe_config.json",
+        "sha256": "08844d12edfdea1e01ba76cb6d6554b286ad8977df055921217cc7b72403e11e"
+    },
+    "gameID": "rob_cash",
+    "rtp": 96.39999999999999,
+    "betDenomination": 1000,
+    "minDenomination": 10,
+    "providerNumber": 1,
+    "standardForceFile": {
+        "file": "force.json",
+        "sha256": "501cee69ebaa1eaaf5391f26cc4c8fc14a3c0f8e5a11e9aa94e634f187b49593"
+    },
+    "bookShelfConfig": [
+        {
+            "name": "base",
+            "tables": [
+                {
+                    "file": "lookUpTable_base_0.csv",
+                    "sha256": "ea12e8431eed893286041e877e2e4c2afe5c42ce14dde3b9143dcaa188505ff9"
+                }
+            ],
+            "cost": 1.0,
+            "rtp": 0.964,
+            "std": 21.56,
+            "bookLength": 100000,
+            "feature": true,
+            "autoEndRoundDisabled": false,
+            "buyBonus": false,
+            "maxWin": 50000,
+            "booksFile": {
+                "file": "books_base.jsonl.zst",
+                "sha256": "9f4e3f53404555c7d89562d411e5d3996c1c9efef2f5b8cc1ffcb86e8a756e1b"
+            },
+            "forceFile": {
+                "file": "force_record_base.json",
+                "sha256": "1dcefaebedc3ae9d6b8401b08ec6fbb70e35a793bf4cd332c9b4cf284e4e2cb8"
+            }
+        },
+        {
+            "name": "ante",
+            "tables": [
+                {
+                    "file": "lookUpTable_ante_0.csv",
+                    "sha256": "ebc4439adf577c01fa06a2e25a719293a5275b241f9d8db1044367424ff86e36"
+                }
+            ],
+            "cost": 3.0,
+            "rtp": 0.964,
+            "std": 15.22,
+            "bookLength": 100000,
+            "feature": true,
+            "autoEndRoundDisabled": false,
+            "buyBonus": false,
+            "maxWin": 50000,
+            "booksFile": {
+                "file": "books_ante.jsonl.zst",
+                "sha256": "9f4e3f53404555c7d89562d411e5d3996c1c9efef2f5b8cc1ffcb86e8a756e1b"
+            },
+            "forceFile": {
+                "file": "force_record_ante.json",
+                "sha256": "1dcefaebedc3ae9d6b8401b08ec6fbb70e35a793bf4cd332c9b4cf284e4e2cb8"
+            }
+        },
+        {
+            "name": "bonus",
+            "tables": [
+                {
+                    "file": "lookUpTable_bonus_0.csv",
+                    "sha256": "1d9a0a14ed43ab81997b360ff77b8273eaecf39c278874e641908f1fdb8d4aa1"
+                }
+            ],
+            "cost": 100.0,
+            "rtp": 0.964,
+            "std": 2.94,
+            "bookLength": 100000,
+            "feature": false,
+            "autoEndRoundDisabled": false,
+            "buyBonus": true,
+            "maxWin": 50000,
+            "booksFile": {
+                "file": "books_bonus.jsonl.zst",
+                "sha256": "44f94a7f62703296efa5f9318f2ae5ff5aa15fcd1a644ea3e07ce367256ea955"
+            },
+            "forceFile": {
+                "file": "force_record_bonus.json",
+                "sha256": "bec70770626cad2f3458a1381cae3ca07f130a0e6a7deba6eb8103111dc85d6d"
+            }
+        },
+        {
+            "name": "hotel",
+            "tables": [
+                {
+                    "file": "lookUpTable_hotel_0.csv",
+                    "sha256": "d94db1fc287ac11eaa185209d92118bf01fd99bcdfc0becde7d19b370c79ba7c"
+                }
+            ],
+            "cost": 150.0,
+            "rtp": 0.964,
+            "std": 2.39,
+            "bookLength": 50000,
+            "feature": false,
+            "autoEndRoundDisabled": false,
+            "buyBonus": true,
+            "maxWin": 50000,
+            "booksFile": {
+                "file": "books_hotel.jsonl.zst",
+                "sha256": "9182196c61557c455a0eb4de5f356a36f1b3e289eee2f820333efd4a8253aab1"
+            },
+            "forceFile": {
+                "file": "force_record_hotel.json",
+                "sha256": "c730c86206c8450c754b53c889b9f1880a311d9ab38d3ec54f011050dcaa4941"
+            }
+        },
+        {
+            "name": "casino",
+            "tables": [
+                {
+                    "file": "lookUpTable_casino_0.csv",
+                    "sha256": "4f2c414227ec2728face9d8dfd230067f572285e8b7f5461f0b16a1bfb1b4c48"
+                }
+            ],
+            "cost": 200.0,
+            "rtp": 0.964,
+            "std": 2.31,
+            "bookLength": 50000,
+            "feature": false,
+            "autoEndRoundDisabled": false,
+            "buyBonus": true,
+            "maxWin": 50000,
+            "booksFile": {
+                "file": "books_casino.jsonl.zst",
+                "sha256": "43c4d552bd2ad21507957ff594e0d99d616b796fc95506c8f7ee269bd4360b6e"
+            },
+            "forceFile": {
+                "file": "force_record_casino.json",
+                "sha256": "8bb1acf40e9065a5d3c9dcd3a8a7615f400b7ccea9561e3139fd5a49ee94f0c2"
+            }
+        },
+        {
+            "name": "museum",
+            "tables": [
+                {
+                    "file": "lookUpTable_museum_0.csv",
+                    "sha256": "c9a6bd992c24c1e25a9f7d64ac272b4f5c3023c5795e1a534cd730914a1a0ffe"
+                }
+            ],
+            "cost": 300.0,
+            "rtp": 0.964,
+            "std": 1.88,
+            "bookLength": 50000,
+            "feature": false,
+            "autoEndRoundDisabled": false,
+            "buyBonus": true,
+            "maxWin": 50000,
+            "booksFile": {
+                "file": "books_museum.jsonl.zst",
+                "sha256": "63a144564adcecf21debeaa26b14ac1189886bb2cc9544a25cb5fdafdb11120f"
+            },
+            "forceFile": {
+                "file": "force_record_museum.json",
+                "sha256": "32538f740c3c2ccb69564fa2111ba266a6b495dc2b69ba2b4f3e77b70b0b66ab"
+            }
+        },
+        {
+            "name": "police",
+            "tables": [
+                {
+                    "file": "lookUpTable_police_0.csv",
+                    "sha256": "f30dc1538734330c19a9e029db60d5a9d848ab23c52f1a6cb259d32bb36719ae"
+                }
+            ],
+            "cost": 350.0,
+            "rtp": 0.964,
+            "std": 1.71,
+            "bookLength": 50000,
+            "feature": false,
+            "autoEndRoundDisabled": false,
+            "buyBonus": true,
+            "maxWin": 50000,
+            "booksFile": {
+                "file": "books_police.jsonl.zst",
+                "sha256": "85bc53af2e25795a4c0d98c1fda3a2d1ce907bdd2048619e436353784ece750f"
+            },
+            "forceFile": {
+                "file": "force_record_police.json",
+                "sha256": "e38354888a7db7286c263ab9fe04ca67e5a879070ef54b0413f082ef55a03197"
+            }
+        }
+    ]
+}

@@ -1,0 +1,68 @@
+{
+    "workingName": "Rob Cash",
+    "frontendConfig": {
+        "file": "fe_config.json",
+        "sha256": "0e11258f4bb0397e24be40d47e328d872252ddac53ae6a01292de1b2cdffaa25"
+    },
+    "gameID": "rob_cash",
+    "rtp": 96.39999999999999,
+    "betDenomination": 1000,
+    "minDenomination": 10,
+    "providerNumber": 1,
+    "standardForceFile": {
+        "file": "force.json",
+        "sha256": "b3e6c3fb1b9cd895aaf19daa07d3173d38e3c04a624629473c5044570e1f8dd0"
+    },
+    "bookShelfConfig": [
+        {
+            "name": "base",
+            "tables": [
+                {
+                    "file": "lookUpTable_base_0.csv",
+                    "sha256": "b31e279396f5b21fc2cb33b875ff5a38ade82d1f9a9c80933fb92f2f3b52e520"
+                }
+            ],
+            "cost": 1.0,
+            "rtp": 0.964,
+            "std": 8.58,
+            "bookLength": 100000,
+            "feature": true,
+            "autoEndRoundDisabled": false,
+            "buyBonus": false,
+            "maxWin": 5000,
+            "booksFile": {
+                "file": "books_base.jsonl.zst",
+                "sha256": "0241a21cce3bd4485d116fd67f2febf3a4dd8f125eb4eb0a10ce9e9da66e483b"
+            },
+            "forceFile": {
+                "file": "force_record_base.json",
+                "sha256": "1acd2c4d3f24cd1bff59af1adf22a219c283025e6194951cd0c52328963ecded"
+            }
+        },
+        {
+            "name": "bonus",
+            "tables": [
+                {
+                    "file": "lookUpTable_bonus_0.csv",
+                    "sha256": "f47baf43ff0c7ad9233d89caaee921bca4ef7c1009c4cad0cbf912528d793276"
+                }
+            ],
+            "cost": 100.0,
+            "rtp": 0.964,
+            "std": 1.85,
+            "bookLength": 100000,
+            "feature": false,
+            "autoEndRoundDisabled": false,
+            "buyBonus": true,
+            "maxWin": 5000,
+            "booksFile": {
+                "file": "books_bonus.jsonl.zst",
+                "sha256": "558a60d123090a988f0146e135a6e43418251e4020f2f4c87ffab3c828459d11"
+            },
+            "forceFile": {
+                "file": "force_record_bonus.json",
+                "sha256": "d1b8a7718ddab2b34103a08c05c132432ed699d063698a92fb746b413bc54215"
+            }
+        }
+    ]
+}

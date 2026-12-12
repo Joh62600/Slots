@@ -1,36 +1,10 @@
-# Fouille Express (dépôt Slots)
+# Slots
 
-Prototype de machine à sous originale sur le thème du braquage : on fouille un tiroir (grille 6 × 4) et chaque case révèle un objet. Selon les objets trouvés, on gagne ou non.
+Machines à sous originales sur le thème du braquage, pensées pour Stake Engine.
 
-![Aperçu du jeu](apercu-jeu.png)
-
-## Lancer le prototype
-
-- **Jeu** : ouvrir `fouille-express.html` dans un navigateur (aucune installation).
-- **Simulation des maths** : `node sim2.js` (Node.js requis). Affiche le retour moyen, le taux de gain et la fréquence du bonus, en jeu de base et en achat de bonus.
-
-## Fichiers
-
-| Fichier | Rôle |
+| Dossier | Contenu |
 |---|---|
-| `fouille-express.html` | Prototype jouable (front) |
-| `engine.js` | Moteur de tirage sans état : un tour complet renvoie une suite d'événements, comme un « book » Stake Engine |
-| `sim2.js` | Simulation Monte-Carlo du RTP |
-| `apercu-jeu.png`, `apercu-bonus.png` | Captures d'écran |
+| [`rob-cash/`](rob-cash/) | **Rob Cash**, la version actuelle : tiroir 8 × 5 qui paie en ways, braquages dans 5 lieux avec une mécanique chacun, mode Ante, maths Math SDK et front graphique. Voir son [README](rob-cash/README.md). |
+| [`fouille-express/`](fouille-express/) | Premier prototype (archive). |
 
-## Maths v0
-
-- Grille 6 × 4, gains « pay anywhere » selon le nombre d'objets identiques (billets, montre, bague, lingot, diamant).
-- Le coffre est le scatter : 3 / 4 / 5+ coffres donnent 8 / 10 / 12 fouilles gratuites, avec +1 au multiplicateur par coffre trouvé pendant le bonus.
-- Gain max 5 000 × la mise. Achat du bonus à 17,5 × la mise.
-- RTP simulé ≈ 96,4 % en jeu de base comme en achat.
-
-## Prérequis Stake Engine (à respecter)
-
-- RTP entre 90 et 98 % pour chaque mode, écart de 0,5 % maximum entre les modes.
-- Gain max réellement atteignable (probabilité de l'ordre de 1 sur 10 millions au moins).
-- Taux de gain du jeu de base d'au moins 1 tour sur 20.
-- Tours sans état : pas de jackpot progressif ni de « gamble ».
-- Maths à produire avec le Math SDK (books en `.jsonl` + tables de correspondance en `.csv`), front avec le Web SDK.
-
-Ces règles viennent en partie de sources tierces : à revérifier dans la documentation officielle Stake Engine avant soumission.
+**Books non inclus** : les fichiers `rob-cash/publish_files/books_*.jsonl.zst` (≈ 400 Mo au total) ne sont pas dans le dépôt, à cause de la limite de taille de GitHub. Les tables `lookUpTable_*.csv` et `index.json` y sont. Pour obtenir les books, relancer les simulations avec `rob-cash/math/run.py` (voir le README de Rob Cash).
