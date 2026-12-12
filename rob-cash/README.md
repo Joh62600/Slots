@@ -139,4 +139,24 @@ Pour régénérer : `PYTHONPATH=<math-sdk> python games/rob_cash/run.py`. Cela s
 7. Faire produire les visuels et le son définitifs. La v6 (« BD de casse », cartoon à l'encre, avec le Braqueur et l'Inspecteur animés et un son entièrement synthétisé : effets par famille, musique de fond base et braquage) suit la v5 (« lampe UV »), qui donne une direction artistique complète en vectoriel : interface, décors des 5 lieux, couleur de rareté par famille, clé violette et wild redessinés, polices embarquées (aucune requête externe). La plupart des objets restent des SVG de prototype restylés ; les fronts précédents sont gardés dans `archive-v1/` (`frontend-v4-cartoon.html`, `frontend-v5-uv.html`). Le son est généré en Web Audio, sans fichier : à remplacer par des sons produits pour la version finale si Stake l'exige.
 8. Les armes sont des objets de décor à voler (aucune violence montrée). Vérifier avec Stake si leur politique de contenu demande d'adoucir ce thème.
 
+## Personnages : mettre tes propres images
+
+Le front affiche par défaut le Braqueur et l'Inspecteur en dessin vectoriel animé. Pour les remplacer par des illustrations (PNG ou WebP à fond transparent, idéalement 160 × 220 ou un multiple, par exemple 640 × 880), remplis le bloc `<script id="charArt">` en haut de `frontend/index.html` :
+
+```json
+{"rob":{"idle":"art/braqueur-idle.png","win":"art/braqueur-joie.png","alarm":"art/braqueur-panique.png"},
+ "insp":{"idle":"art/inspecteur.png","win":"art/inspecteur-fier.png","lose":"art/inspecteur-ko.png"}}
+```
+
+- États du Braqueur : `idle`, `search`, `win`, `dance`, `key`, `meh`, `alarm`, `throw`, `hack`, `run`.
+- États de l'Inspecteur : `idle` (ou `peer`), `enter`, `stamp`, `win`, `lose`, `leave`, `run`.
+- Un état sans image reprend `idle`. Les mouvements (saut, danse, tremblement, course) restent appliqués aux images.
+- Les GIF, WebP et PNG animés marchent aussi, pour des personnages animés image par image.
+- Les chemins sont relatifs à `index.html` : place les images dans `frontend/art/`.
+
+
+### Décors illustrés (v8)
+
+Le bloc `<script id="sceneArt">` en haut de `frontend/index.html` donne l'image de fond par lieu : clés `base`, `hotel`, `police`, `museum`, `casino`, `bank` (data URI ou chemin relatif, JPG/WebP 16:9, 1920 × 1080 conseillé). Un lieu sans image garde son fond dégradé CSS. Un voile sombre est posé par-dessus pour garder la grille lisible. Sources HD dans `art-source/`.
+
 > **Note dépôt GitHub** : les `books_*.jsonl.zst` de `publish_files/` ne sont pas versionnés (trop lourds). Régénère-les avec `math/run.py` avant un envoi sur Stake Engine.
