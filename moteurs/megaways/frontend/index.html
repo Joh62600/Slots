@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Megaways</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div id="logo"></div>
+    <div id="demo" class="hidden" data-text="demo">MODE DÉMO</div>
+  </header>
+
+  <main id="game"></main>
+
+  <footer>
+    <div class="meter"><span data-text="balance">SOLDE</span><b id="balance">—</b></div>
+    <div class="meter bet">
+      <span data-text="bet">MISE</span>
+      <div><button id="bet-minus" class="lockable small">−</button><b id="bet">—</b><button id="bet-plus" class="lockable small">+</button></div>
+    </div>
+    <div class="meter"><span data-text="win">GAIN</span><b id="win">—</b></div>
+    <div class="buttons">
+      <button id="info" class="small">i</button>
+      <button id="turbo" class="small">⚡</button>
+      <button id="auto" class="small">AUTO</button>
+      <button id="buy" class="lockable" data-text="buy">ACHAT BONUS</button>
+      <button id="spin" class="lockable" data-text="spin">SPIN</button>
+    </div>
+  </footer>
+
+  <div id="buy-modal" class="modal hidden">
+    <div class="box">
+      <h2 data-text="buy">ACHAT BONUS</h2>
+      <p><span data-text="freeSpins">FREE SPINS</span> : <b id="buy-price"></b></p>
+      <div class="row"><button id="buy-cancel">Annuler</button><button id="buy-ok">Acheter</button></div>
+    </div>
+  </div>
+
+  <div id="info-modal" class="modal hidden">
+    <div class="box wide"><div id="rules"></div><button id="info-close">Fermer</button></div>
+  </div>
+
+  <div id="toast" class="hidden"></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
