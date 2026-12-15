@@ -1,0 +1,57 @@
+{
+  "_aide": "Pour changer les graphismes : remplacer les fichiers de ce dossier (ou changer les chemins ci-dessous). Les images peuvent être en .png, .webp, .svg ou .jpg. Voir megaways/README.md.",
+  "title": "Megaways Template",
+  "currencyDecimals": 2,
+
+  "symbols": {
+    "H1": { "image": "symbols/H1.svg", "name": "Rubis" },
+    "H2": { "image": "symbols/H2.svg", "name": "Saphir" },
+    "H3": { "image": "symbols/H3.svg", "name": "Émeraude" },
+    "H4": { "image": "symbols/H4.svg", "name": "Améthyste" },
+    "L1": { "image": "symbols/L1.svg", "name": "A" },
+    "L2": { "image": "symbols/L2.svg", "name": "K" },
+    "L3": { "image": "symbols/L3.svg", "name": "Q" },
+    "L4": { "image": "symbols/L4.svg", "name": "J" },
+    "L5": { "image": "symbols/L5.svg", "name": "10" },
+    "W":  { "image": "symbols/W.svg",  "name": "Wild" },
+    "S":  { "image": "symbols/S.svg",  "name": "Scatter" }
+  },
+
+  "background": { "basegame": "", "freegame": "" },
+  "logo": "",
+
+  "colors": {
+    "background": "#1b0f2e",
+    "backgroundFree": "#0e1f3a",
+    "frame": "#2c1a4a",
+    "frameBorder": "#ffcc4d",
+    "cell": "rgba(255,255,255,0.04)",
+    "topReel": "rgba(255,204,77,0.10)",
+    "text": "#ffffff",
+    "accent": "#ffcc4d",
+    "win": "#ffe680",
+    "button": "#ff3d7f"
+  },
+  "font": "'Trebuchet MS', Arial, sans-serif",
+
+  "sounds": {
+    "_aide": "Facultatif : chemins vers des .mp3/.ogg. Laisser vide pour aucun son.",
+    "spin": "", "stop": "", "win": "", "bigWin": "", "tumble": "", "scatter": "", "freeSpins": "", "multiplier": ""
+  },
+
+  "texts": {
+    "spin": "SPIN",
+    "buy": "ACHAT BONUS",
+    "freeSpins": "FREE SPINS",
+    "won": "GAGNÉ",
+    "ways": "WAYS",
+    "maxWin": "GAIN MAX",
+    "totalWin": "GAIN TOTAL",
+    "balance": "SOLDE",
+    "bet": "MISE",
+    "win": "GAIN",
+    "demo": "MODE DÉMO"
+  },
+
+  "speed": { "normal": 1, "turbo": 0.35 }
+}
